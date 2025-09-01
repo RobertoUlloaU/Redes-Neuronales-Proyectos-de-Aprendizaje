@@ -21,7 +21,7 @@ fahrenheit = np.array([
 # Creamos el modelo
 #modelo = tf.keras.Sequential([capa])
 
-#y esto es la caapa en la esta aparte de las redes de entrada y salida, las capas ocultas
+#y esto es la red neuronal que tiene capas ocultas
 oculta1 = tf.keras.layers.Dense(units=3, input_shape=[1])
 oculta2 = tf.keras.layers.Dense(units=3)
 salida = tf.keras.layers.Dense(units=1)

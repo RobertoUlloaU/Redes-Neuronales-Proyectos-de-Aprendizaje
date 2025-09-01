@@ -4,14 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="fcbdd9c1-9d17-48c5-8ab2-82c4998b6093" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/.idea/PythonProject.iml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/RedNeuronal.py" afterDir="false" />
-    </list>
+    <list default="true" id="fcbdd9c1-9d17-48c5-8ab2-82c4998b6093" name="Changes" comment="Creé un modelo para entender el funcionamiento de redes neuronales. Uno de los modelos utiliza únicamente la entrada y la salida, pero no es muy preciso; está comentado en el código. La última versión que probé, con capas ocultas adicionales, es más precisa debido a su mayor complejidad. Aún estoy evaluando si se puede optimizar el código para que aprenda más rápido y requiera menos épocas." />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -27,6 +20,12 @@
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
+  <component name="GithubPullRequestsUISettings"><![CDATA[{
+  "selectedUrlAndAccountId": {
+    "url": "https://github.com/RobertoUlloaU/Redes-Neuronales-Proyectos-de-Aprendizaje.git",
+    "accountId": "0c746e14-f226-422c-bd01-a8ee91ab7a02"
+  }
+}]]></component>
   <component name="ProjectColorInfo"><![CDATA[{
   "associatedIndex": 5
 }]]></component>
@@ -66,12 +65,25 @@
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
       <updated>1756741978137</updated>
-      <workItem from="1756741979168" duration="6922000" />
+      <workItem from="1756741979168" duration="7316000" />
     </task>
+    <task id="LOCAL-00001" summary="Creé un modelo para entender el funcionamiento de redes neuronales. Uno de los modelos utiliza únicamente la entrada y la salida, pero no es muy preciso; está comentado en el código. La última versión que probé, con capas ocultas adicionales, es más precisa debido a su mayor complejidad. Aún estoy evaluando si se puede optimizar el código para que aprenda más rápido y requiera menos épocas.">
+      <option name="closed" value="true" />
+      <created>1756749351158</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1756749351158</updated>
+    </task>
+    <option name="localTasksCounter" value="2" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
     <option name="version" value="3" />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="Creé un modelo para entender el funcionamiento de redes neuronales. Uno de los modelos utiliza únicamente la entrada y la salida, pero no es muy preciso; está comentado en el código. La última versión que probé, con capas ocultas adicionales, es más precisa debido a su mayor complejidad. Aún estoy evaluando si se puede optimizar el código para que aprenda más rápido y requiera menos épocas." />
+    <option name="LAST_COMMIT_MESSAGE" value="Creé un modelo para entender el funcionamiento de redes neuronales. Uno de los modelos utiliza únicamente la entrada y la salida, pero no es muy preciso; está comentado en el código. La última versión que probé, con capas ocultas adicionales, es más precisa debido a su mayor complejidad. Aún estoy evaluando si se puede optimizar el código para que aprenda más rápido y requiera menos épocas." />
   </component>
   <component name="com.intellij.coverage.CoverageDataManagerImpl">
     <SUITE FILE_PATH="coverage/PythonProject$RedNeuronal.coverage" NAME="RedNeuronal Coverage Results" MODIFIED="1756748750255" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
